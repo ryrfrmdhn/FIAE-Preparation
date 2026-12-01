@@ -1,19 +1,22 @@
-// ====================================
+// ==============================================
 // 1. VAR (Veraltet - Function Scope)
-// ====================================
+// ==============================================
 var zielSprache = "Englisch";
 if(true){
     var zielSprache = "Deutsch";
 }
-
 console.log("Var:", zielSprache);
-// Notizen : Antwort ist Deutsch, denn if true das Antwort ist Deutsch.
 
-// ============================================
+// Notizen (DE): Die Ausgabe ist "Deutsch", weil var den Block-Scope ignoriert und die äußere Variable überschreibt.
+// Catatan (ID): Output-nya "Deutsch", karena var mengabaikan batas kurung kurawal (Block Scope) dan menimpa variabel di luar.
+
+// ==============================================
 // 2. LET (Modern -Block Scope & Veränderbar)
-// ============================================
+// ==============================================
 
+// Ich habe Experiment A ausprobiert: Block-Gültigkeitsbereich (eingeschlossen in geschweifte Klammern)
 // Percobaan A: Block Scope (terkunci di dalam kurung kurawal)
+
 let zielSpracheLet = "Englisch";
 if(true){
     let zielSpracheLet ="Deutsch";
@@ -21,13 +24,18 @@ if(true){
 }
 console.log("Let di luar if:", zielSpracheLet);
 
-// Percobaan B: Mengubah Nilai (Reassigment)
+// Ich habe Experiment B ausprobiert : Werte ändern (Neuzuweisung)
+// Percobaan B: Mengubah Nilai (Reassignment)
+
 let punkte = 0;
 punkte = 10; 
+console.log("Punkte Aktuell:", punkte);
 
-console.log("Punkte Aktuell:", punkte)
+// Notizen : let ist im Block-Scope isoliert und erlaubt eine Neuzuweisung des Wertes, aber keine erneute Deklaration.
+// Catatan : let terisolasi di dalam Block Scope dan nilainya bisa diubah ulang, tetapi tidak boleh dideklarasikan ulang.
+
 //================================================
-// 3. CONST (Modern - STandard & Unveräderlich)
+// 3. CONST (Modern - Standard & Unveränderlich)
 //================================================
 
 const zielBeruf = "Fachinformatiker für Anwendungsentwicklung";
@@ -39,3 +47,6 @@ if (true){
 }
 console.log("Beruf:", zielBeruf);
 console.log("Const di luar if:", zielPunkte);
+
+// Notizen : const ist der Standard für unveränderliche Werte (Neuzuweisung führt zu TypeError) und gilt nur im Block-Scope.
+// Catatan : const adalah standar untuk nilai tetap (mengubah nilai memicu TypeError) dan hanya berlaku di dalam Block Scope.
