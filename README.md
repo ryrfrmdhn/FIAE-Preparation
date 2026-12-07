@@ -11,6 +11,7 @@ Ausbildung zum Fachinformatiker für Anwendungsentwicklung (FIAE).
 
 ## Aktueller Stand
 * `01-variables.js` – Grundlagen zu Variablen (`const`, `let`) und primitiven Datentypen in JavaScript.
+* `02-variablendeklaration.js` und `02-variablendeklaration.html` - Verwendung von Variablen, damit ein Button Klicks dynamisch hochzählt.
 
 ---
 Autor: Ray Rafi 
